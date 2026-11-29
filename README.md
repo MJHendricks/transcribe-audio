@@ -15,9 +15,9 @@ This readme was generated using [my readme-generator project](https://github.com
 ## Usage
 To use `transcribe-audio`, you need to have Python installed on your system. This is best used as a base for other projects, however it can be run independently by calling the "save" functions in the transcribe function:
 
-```
-    save_json(segments,info)
-    save_txt(segments)
+```python
+save_json(segments,info)
+save_txt(segments)
 ```
 
 ## Project Accuracy
