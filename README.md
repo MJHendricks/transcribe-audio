@@ -40,5 +40,10 @@ save_json(segments,info)
 save_txt(segments)
 ```
 
+Run the transcribe function:
+```bash
+python transcribe.py <path/to/file.mp3>
+```
+
 ## Project Accuracy
-TBA
+To be tested.
