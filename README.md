@@ -13,11 +13,27 @@ This readme was generated using [my readme-generator project](https://github.com
 - **User-Friendly Interface**: The project includes a simple command-line interface for easy usage.
 
 ## Usage
-To use `transcribe-audio`, you need to have Python installed on your system. This is best used as a base for other projects, however it can be run independently by calling the "save" functions in the transcribe function:
+To use `transcribe-audio`, you need to have Python, faster-whisper and FFMPEG installed on your system. 
+```bash
+pip install faster-whisper
+```
 
-```python
-save_json(segments,info)
-save_txt(segments)
+Installing FFMPEG:
+```Windows
+winget install ffmpeg
+```
+```Linux
+sudo apt install ffmpeg
+```
+```macOS
+brew install ffmpeg
+```
+
+This is best used as a base for other projects, however it can be run independently by calling the "save" functions in the transcribe function:
+
+```
+    save_json(segments,info)
+    save_txt(segments)
 ```
 
 ## Project Accuracy
