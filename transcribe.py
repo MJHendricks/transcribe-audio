@@ -18,10 +18,10 @@ def transcribe(path,size="small"):
 
     segments = list(segments)
 
-    # debug purposes only, remove for final push
+    # uncomment to run transcribe.py from console.
 
-    save_json(segments,info)
-    save_txt(segments)
+    # save_json(segments,info)
+    # save_txt(segments)
 
 def save_json(segments,info):
     segment_list =[]
