@@ -19,13 +19,17 @@ pip install faster-whisper
 ```
 
 Installing FFMPEG:
-```Windows
+
+Windows:
+```
 winget install ffmpeg
 ```
-```Linux
+Linux:
+```
 sudo apt install ffmpeg
 ```
-```macOS
+macOS:
+```
 brew install ffmpeg
 ```
 
